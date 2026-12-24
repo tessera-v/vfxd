@@ -1,0 +1,19 @@
+[package]
+name = "vfxd"
+version = "0.0.2"
+edition = "2024"
+rust-version = "1.98.1"
+license = "MIT"
+
+[dependencies]
+rkyv = { version ="0.8.17", features=["bytecheck"]}
+
+[features]
+default = []
+full = ["prim", "binary", "fictum", "verum", "string", "big_string"]
+prim = []
+binary = []
+fictum = []
+verum = []
+string = []
+big_string = []
