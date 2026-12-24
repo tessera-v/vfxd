@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-24
+
 ### Added
 
 - Unified `VfxdError` type in `src/error.rs` with `Display`, `Error::source`, and `From` conversions for rkyv and UTF-8 errors.
@@ -14,7 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Formatted the `rkyv` dependency declaration in `Cargo.toml`.
-- Added crate-level documentation, the always-compiled `error` module, and a feature-gated usage example to `src/lib.rs`. `#![warn(missing_docs)]` is intentionally omitted because existing modules are not yet documented.
+- Added crate-level documentation, the always-compiled `error` module, and a feature-gated usage example to `src/lib.rs`. `#![warn(missing_docs)]` is intentionally omitted.
 - Migrated `src/prim.rs` to a sealed `Number` trait, private `Prim` field, unified `VfxdError` API, archived `value()` getter, Rustdoc documentation, and unit tests.
 - Migrated `src/binary.rs` to private bytes, `Binary::new`, `TryFrom<&[u8]>`, unified `VfxdError` API, zero-allocation little-endian `iter_f32`, documentation, and boundary tests.
 - Migrated `src/fictum.rs` to private fields, UTF-8-safe truncation in `Fictum::new`, native/archived getters, total `as_str`/`as_str_from_archived`, `access`/`from_bytes` with semantic length checks, documentation, and boundary tests.
