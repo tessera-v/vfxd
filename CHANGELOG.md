@@ -9,4 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Unified `VfxdError` type in `src/error.rs` with `Display`, `Error::source`, and `From` conversions for rkyv and UTF-8 errors (TASK-001).
+- Unified `VfxdError` type in `src/error.rs` with `Display`, `Error::source`, and `From` conversions for rkyv and UTF-8 errors.
+
+### Changed
+
+- Formatted the `rkyv` dependency declaration in `Cargo.toml`.
